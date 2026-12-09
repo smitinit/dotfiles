@@ -1,0 +1,198 @@
+{
+    "workbench.sideBar.location": "right",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "github.copilot.nextEditSuggestions.eagerness": "low",
+    "ruff.configuration": "",
+    "[python]": {
+        "editor.formatOnSave": false,
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "[xml]": {
+        "editor.defaultFormatter": "DotJoshJohnson.xml"
+    },
+    "git.openRepositoryInParentFolders": "never",
+    "ruff.format.args": [
+        "--config=format.quote-style=\"single\""
+    ],
+    "workbench.startupEditor": "none",
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    // =========================
+    // General
+    // =========================
+    // "editor.rulers": [
+    //     80
+    // ],
+    "editor.cursorSurroundingLines": 5,
+    // =========================
+    // Search
+    // =========================
+    "vim.ignorecase": true,
+    "vim.smartcase": true,
+    "vim.incsearch": true,
+    "vim.hlsearch": true,
+    // =========================
+    // Code navigation
+    // =========================
+    "editor.matchBrackets": "always",
+    // =========================
+    // Whitespace
+    // =========================
+    // "editor.renderWhitespace": "all",
+    // =========================
+    // VSCodeVim
+    // =========================
+    "vim.useCtrlKeys": true,
+    "vim.leader": " ",
+    "vim.useSystemClipboard": true,
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+            "before": [
+                "<leader>",
+                "e"
+            ],
+            "commands": [
+                "workbench.action.toggleSidebarVisibility"
+            ]
+        }
+    ],
+    "editor.stickyScroll.enabled": false,
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilotcli:",
+    "editor.minimap.enabled": false,
+    "workbench.browser.showInTitleBar": false,
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "files.autoSave": "onFocusChange",
+    "gitlens.views.scm.grouped.views": {
+        "commits": true,
+        "branches": true,
+        "remotes": true,
+        "stashes": true,
+        "tags": true,
+        "worktrees": true,
+        "contributors": true,
+        "fileHistory": false,
+        "repositories": true,
+        "searchAndCompare": false,
+        "launchpad": true
+    },
+    "workbench.colorCustomizations": {
+        "[Vira*]": {
+            "statusBar.debuggingBackground": "#FFFFFF33",
+            "statusBar.debuggingForeground": "#FFFFFF",
+            "toolbar.activeBackground": "#FFFFFF26",
+            "button.background": "#FFFFFF",
+            "button.hoverBackground": "#FFFFFFcc",
+            "extensionButton.separator": "#FFFFFF33",
+            "extensionButton.background": "#FFFFFF14",
+            "extensionButton.border": "#FFFFFF14",
+            "extensionButton.foreground": "#FFFFFF",
+            "extensionButton.hoverBackground": "#FFFFFF33",
+            "extensionButton.prominentForeground": "#FFFFFF",
+            "extensionButton.prominentBackground": "#FFFFFF14",
+            "extensionButton.prominentHoverBackground": "#FFFFFF33",
+            "activityBarBadge.background": "#FFFFFF",
+            "activityBar.activeBorder": "#FFFFFF",
+            "activityBarTop.activeBorder": "#FFFFFF",
+            "list.inactiveSelectionIconForeground": "#FFFFFF",
+            "list.activeSelectionForeground": "#FFFFFF",
+            "list.inactiveSelectionForeground": "#FFFFFF",
+            "list.highlightForeground": "#FFFFFF",
+            "sash.hoverBorder": "#FFFFFF80",
+            "list.activeSelectionIconForeground": "#FFFFFF",
+            "scrollbarSlider.activeBackground": "#FFFFFF80",
+            "editorSuggestWidget.highlightForeground": "#FFFFFF",
+            "textLink.foreground": "#FFFFFF",
+            "progressBar.background": "#FFFFFF",
+            "pickerGroup.foreground": "#FFFFFF",
+            "tab.activeBorder": "#FFFFFF",
+            "tab.activeBorderTop": "#FFFFFF00",
+            "tab.unfocusedActiveBorder": "#FFFFFF",
+            "tab.unfocusedActiveBorderTop": "#FFFFFF00",
+            "tab.activeModifiedBorder": "#FFFFFF00",
+            "notificationLink.foreground": "#FFFFFF",
+            "editorWidget.resizeBorder": "#FFFFFF",
+            "editorWidget.border": "#FFFFFF",
+            "settings.modifiedItemIndicator": "#FFFFFF",
+            "panelTitle.activeBorder": "#FFFFFF",
+            "breadcrumb.activeSelectionForeground": "#FFFFFF",
+            "menu.selectionForeground": "#FFFFFF",
+            "menubar.selectionForeground": "#FFFFFF",
+            "editor.findMatchBorder": "#FFFFFF",
+            "selection.background": "#FFFFFF40",
+            "statusBarItem.remoteBackground": "#FFFFFF14",
+            "statusBarItem.remoteHoverBackground": "#FFFFFF",
+            "statusBarItem.remoteForeground": "#FFFFFF",
+            "notebook.inactiveFocusedCellBorder": "#FFFFFF80",
+            "chat.slashCommandForeground": "#FFFFFF",
+            "chat.avatarForeground": "#FFFFFF",
+            "activityBarBadge.foreground": "#000000",
+            "button.foreground": "#000000",
+            "statusBarItem.remoteHoverForeground": "#000000"
+        }
+    },
+    "viraTheme.accent": "White",
+    "viraTheme.useOutlinedIcons": true,
+    "viraTheme.syncProductIcons": false,
+    "editor.tokenColorCustomizations": {},
+    "launches": {
+        "AttachOdoo": "Odoo: Attach"
+    },
+    "workbench.iconTheme": "material-icon-theme",
+    "window.commandCenter": false,
+    "window.menuBarVisibility": "compact",
+    "debug.breakpointsView.presentation": "tree",
+    "debug.inlineValues": "on",
+    "debug.showVariableTypes": true,
+    "debug.terminal.clearBeforeReusing": true,
+    "debugpy.showPythonInlineValues": true,
+    "editor.wordWrap": "wordWrapColumn",
+    "editor.wordWrapColumn": 100,
+    "python.analysis.autoFormatStrings": false,
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "autoDocstring.quoteStyle": "'''",
+    "files.watcherExclude": {
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true,
+        "**/.hg/store/**": true,
+        "**/__pycache__/**": true,
+        "**/.venv/**": true,
+        "**/node_modules/**": true,
+        "**/filestore/**": true,
+        "**/logs/**": true
+    },
+    // Reduce unnecessary search indexing
+    "search.exclude": {
+        "**/.git": true,
+        "**/.venv": true,
+        "**/__pycache__": true,
+        "**/node_modules": true,
+        "**/filestore": true,
+        "**/logs": true,
+        "**/i18n": true,
+        "**/tests": true
+    },
+    // Python / Pylance optimization
+    "python.analysis.diagnosticMode": "openFilesOnly",
+    "python.analysis.indexing": false,
+    // Editor performance
+    "editor.suggest.preview": false,
+    "editor.hover.delay": 500,
+    "editor.smoothScrolling": false,
+    "workbench.list.smoothScrolling": false,
+    // Reduce unnecessary UI work
+    "editor.codeLens": false,
+    "zenMode.showTabs": "none",
+    "chat.viewSessions.orientation": "stacked",
+    "[scss]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "debug.onTaskErrors": "abort",
+}
